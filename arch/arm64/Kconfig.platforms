@@ -351,6 +351,15 @@ config ARCH_REALTEK_RTD
 	  This enables support for the ARMv8 based Realtek RTD chipsets,
 	  like the RTD1295.
 
+config ARCH_REALTEK_SWITCH
+	bool "Realtek switch SoCs"
+	help
+	  This enables support for ARM64 based Realtek Ethernet switch SoCs,
+	  such as the RTL933x family.
+
+	  Say Y if you plan to run this kernel on a board based on one of
+	  these SoCs.
+
 endif # ARCH_REALTEK
 
 config ARCH_RENESAS
