@@ -3567,6 +3567,15 @@ F:	arch/arm/mach-realtek/
 F:	arch/arm64/boot/dts/realtek/
 F:	drivers/pinctrl/realtek/
 
+ARM/REALTEK SWITCH ARCHITECTURE
+M:	Jonas Jelonek <jonas@jonasjelonek.de>
+L:	linux-arm-kernel@lists.infradead.org (moderated for non-subscribers)
+L:	linux-realtek-soc@lists.infradead.org (moderated for non-subscribers)
+S:	Maintained
+F:	arch/arm64/boot/dts/realtek/rtl*.dts*
+K:	\b(?:CONFIG_)?ARCH_REALTEK_SWITCH\b
+K:	\brealtek,rtl9335\b
+
 ARM/RISC-V/RENESAS ARCHITECTURE
 M:	Geert Uytterhoeven <geert+renesas@glider.be>
 M:	Magnus Damm <magnus.damm@gmail.com>
