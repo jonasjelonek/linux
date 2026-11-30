@@ -12,3 +12,5 @@ dtb-$(CONFIG_ARCH_REALTEK_RTD) += rtd1501s-phantom-8gb.dtb
 dtb-$(CONFIG_ARCH_REALTEK_RTD) += rtd1619-mjolnir.dtb
 dtb-$(CONFIG_ARCH_REALTEK_RTD) += rtd1861b-krypton-8gb.dtb
 dtb-$(CONFIG_ARCH_REALTEK_RTD) += rtd1920s-smallville-4gb.dtb
+
+dtb-$(CONFIG_ARCH_REALTEK_SWITCH) += rtl9335-unipoe-pm228tvxm-4x-da-v2.dtb
