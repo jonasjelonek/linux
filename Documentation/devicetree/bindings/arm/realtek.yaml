@@ -73,6 +73,12 @@ properties:
               - realtek,smallville # Realtek Smallville EVB (4GB)
           - const: realtek,rtd1920s
 
+      - description: RTL9335 SoC based boards
+        items:
+          - enum:
+              - unipoe,pm228tvxm-4x-da-v2
+          - const: realtek,rtl9335
+
 additionalProperties: true
 
 ...
