@@ -1815,6 +1815,8 @@ patternProperties:
     description: Beijing Ultrapower Software Co., Ltd.
   "^uni-t,.*":
     description: Uni-Trend Technology (China) Co., Ltd.
+  "^unipoe,.*":
+    description: UNIPOE IoT Technology Co., Ltd.
   "^uniwest,.*":
     description: United Western Technologies Corp (UniWest)
   "^upisemi,.*":
