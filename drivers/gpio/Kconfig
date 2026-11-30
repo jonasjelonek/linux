@@ -673,8 +673,8 @@ config GPIO_ROCKCHIP
 
 config GPIO_RTD
 	tristate "Realtek DHC GPIO support"
-	depends on ARCH_REALTEK || COMPILE_TEST
-	default ARCH_REALTEK
+	depends on ARCH_REALTEK_RTD || COMPILE_TEST
+	default ARCH_REALTEK_RTD
 	select GPIOLIB_IRQCHIP
 	help
 	  This option enables support for GPIOs found on Realtek DHC(Digital
@@ -686,8 +686,8 @@ config GPIO_RTD
 
 config GPIO_RTD1625
 	tristate "Realtek DHC RTD1625 GPIO support"
-	depends on ARCH_REALTEK || COMPILE_TEST
-	default ARCH_REALTEK
+	depends on ARCH_REALTEK_RTD || COMPILE_TEST
+	default ARCH_REALTEK_RTD
 	select GPIOLIB_IRQCHIP
 	select GPIO_REGMAP
 	select REGMAP_MMIO

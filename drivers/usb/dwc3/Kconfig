@@ -192,7 +192,7 @@ config USB_DWC3_OCTEON
 
 config USB_DWC3_RTK
 	tristate "Realtek DWC3 Platform Driver"
-	depends on OF && ARCH_REALTEK
+	depends on OF && ARCH_REALTEK_RTD
 	default USB_DWC3
 	select USB_ROLE_SWITCH
 	help

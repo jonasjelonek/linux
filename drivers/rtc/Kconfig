@@ -2063,8 +2063,8 @@ config RTC_DRV_CPCAP
 
 config RTC_DRV_RTD119X
 	bool "Realtek RTD129x RTC"
-	depends on ARCH_REALTEK || COMPILE_TEST
-	default ARCH_REALTEK
+	depends on ARCH_REALTEK_RTD || COMPILE_TEST
+	default ARCH_REALTEK_RTD
 	help
 	  If you say yes here, you get support for the RTD1295 SoC
 	  Real Time Clock.

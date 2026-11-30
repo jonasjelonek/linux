@@ -1,4 +1,4 @@
 # SPDX-License-Identifier: GPL-2.0
-dtb-$(CONFIG_ARCH_REALTEK) += \
+dtb-$(CONFIG_ARCH_REALTEK_RTD) += \
 	rtd1195-horseradish.dtb \
 	rtd1195-mele-x1000.dtb

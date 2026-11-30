@@ -989,7 +989,7 @@ config SPI_RSPI
 
 config SPI_RTK_NOR
 	tristate "Realtek SPI-NOR flash controller"
-	depends on ARCH_REALTEK || COMPILE_TEST
+	depends on ARCH_REALTEK_RTD || COMPILE_TEST
 	depends on SPI_MEM
 	help
 	  This enables support for the SPI NOR Flash Controller found on

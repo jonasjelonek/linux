@@ -339,12 +339,19 @@ config ARCH_QCOM
 	help
 	  This enables support for the ARMv8 based Qualcomm chipsets.
 
-config ARCH_REALTEK
+menuconfig ARCH_REALTEK
 	bool "Realtek Platforms"
+
+if ARCH_REALTEK
+
+config ARCH_REALTEK_RTD
+	bool "Realtek RTD SoCs"
 	select RESET_CONTROLLER
 	help
-	  This enables support for the ARMv8 based Realtek chipsets,
+	  This enables support for the ARMv8 based Realtek RTD chipsets,
 	  like the RTD1295.
+
+endif # ARCH_REALTEK
 
 config ARCH_RENESAS
 	bool "Renesas SoC Platforms"

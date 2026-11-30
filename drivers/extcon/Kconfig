@@ -219,7 +219,7 @@ config EXTCON_USBC_TUSB320
 
 config EXTCON_RTK_TYPE_C
 	tristate "Realtek RTD SoC extcon Type-C Driver"
-	depends on ARCH_REALTEK || COMPILE_TEST
+	depends on ARCH_REALTEK_RTD || COMPILE_TEST
 	depends on TYPEC
 	select USB_COMMON
 	help
